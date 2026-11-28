@@ -1,27 +1,28 @@
 
 <!-- HEADER -->
-<div align="center">
+<h1 align="center">Hi, I'm Sai Shiva</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6C63FF,50:3B82F6,100:00D4FF&height=200&section=header&text=Sai%20Shiva&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=AI%20%7C%20ML%20%7C%20FinTech%20%7C%20Software%20Engineering&descAlignY=68&descSize=17" width="100%" />
+<p align="center">
+  <b>Computer Science Engineer | AI/ML Engineer | FinTech Enthusiast</b>
+</p>
 
-<a href="https://linkedin.com/in/sai-shiva11">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://11saishiva.github.io/sai-shiva-profile/">
-<img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="mailto:saiishiva123@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/11saishiva">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://linkedin.com/in/sai-shiva11">LinkedIn</a> •
+  <a href="https://11saishiva.github.io/sai-shiva-profile/">Portfolio</a> •
+  <a href="mailto:saiishiva123@gmail.com">Email</a>
+</p>
 
-<br/>
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems.;Exploring+AI+%26+Machine+Learning.;Interested+in+Quantitative+Finance.;Turning+ideas+into+working+systems." />
+### Hi Guys!!!
 
-</div>
+I'm a Computer Science Engineering undergraduate with an Honours specialization in Financial Technologies, interested in building intelligent systems at the intersection of **AI, software engineering, and quantitative finance**.
+
+- Currently exploring **MLOps, LLMs, and AI engineering**.
+- Interested in machine learning, deep learning, and quantitative finance.
+- Experienced in developing end-to-end ML systems and backend applications.
+- Interested in applying computational methods to real-world financial and engineering problems.
+
 
 ---
 
