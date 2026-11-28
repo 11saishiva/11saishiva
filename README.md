@@ -1,108 +1,201 @@
 
-<h1 align="center">Hi, I'm Sai Shiva</h1>
+<!-- HEADER -->
+<div align="center">
 
-<p align="center">
-  <b>Computer Science Engineer | AI/ML Engineer | FinTech Enthusiast</b>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6C63FF,50:3B82F6,100:00D4FF&height=200&section=header&text=Sai%20Shiva&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=AI%20%7C%20ML%20%7C%20FinTech%20%7C%20Software%20Engineering&descAlignY=68&descSize=17" width="100%" />
 
-<p align="center">
-  <a href="https://linkedin.com/in/sai-shiva11">LinkedIn</a> •
-  <a href="https://11saishiva.github.io/sai-shiva-profile/">Portfolio</a> •
-  <a href="mailto:saiishiva123@gmail.com">Email</a>
-</p>
+<a href="https://linkedin.com/in/sai-shiva11">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://11saishiva.github.io/sai-shiva-profile/">
+<img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:saiishiva123@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/11saishiva">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems.;Exploring+AI+%26+Machine+Learning.;Interested+in+Quantitative+Finance.;Turning+ideas+into+working+systems." />
+
+</div>
 
 ---
 
-### About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science Engineering undergraduate with an Honours specialization in Financial Technologies, interested in building intelligent systems at the intersection of **AI, software engineering, and quantitative finance**.
+```python
+class Developer:
 
-- Currently exploring **MLOps, LLMs, and AI engineering**.
-- Interested in machine learning, deep learning, and quantitative finance.
-- Experienced in developing end-to-end ML systems and backend applications.
-- Interested in applying computational methods to real-world financial and engineering problems.
+    def __init__(self):
+        self.name = "Sai Shiva"
+        self.education = "B.Tech CSE (Honours in FinTech)"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "MLOps & LLM Engineering",
+            "Quantitative Finance",
+            "Software Engineering"
+        ]
+        self.currently_exploring = [
+            "Agentic AI",
+            "LLM-powered Systems",
+            "Algorithmic Trading"
+        ]
 
-### Technical Skills
+    def say_hello(self):
+        print("Always learning. Always building.")
 
-**Languages**
-  
-Python · C++ · SQL · R · JavaScript · Pine Script
+me = Developer()
+me.say_hello()
+```
 
-**AI / Machine Learning**
+I'm a Computer Science Engineering undergraduate passionate about building intelligent systems at the intersection of **AI, software engineering, and financial technology**.
 
-PyTorch · TensorFlow · Scikit-learn · Deep Learning ·
-Feature Engineering · Model Evaluation
+I enjoy experimenting with machine learning, developing end-to-end applications, and exploring computational approaches to real-world problems.
 
-**Backend & Development**
+---
 
-FastAPI · Flask · Node.js · Express.js · React · TypeScript
+## 🛠️ Tech Stack
 
-**Data & Infrastructure**
+<div align="center">
 
-PostgreSQL · SQLite · Supabase · Docker · Git · Linux · NetworkX
+### Languages
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,java,r&theme=dark" />
 
-**Finance & Research**
+### AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
 
-Quantitative Finance · Algorithmic Trading · Time-Series Analysis ·
-Financial Modelling · Statistical Analysis
+### Development & Backend
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,react&theme=dark" />
 
-### Featured Projects
+### Databases & Tools
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,docker,git,linux,vscode&theme=dark" />
 
-**[Ripple – AI Change Impact & Risk Assistant](https://github.com/sifymdp/lab-ripple)**
+</div>
 
-An AI-assisted software engineering system for analysing code changes, tracing dependencies, identifying affected components, and generating evidence-backed risk assessments.
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ Ripple
+**AI-powered Change Impact Analysis**
+
+A Git-based system that traces code dependencies, identifies potentially affected components and generates evidence-backed risk assessments.
 
 `Python` `FastAPI` `PostgreSQL` `NetworkX` `Tree-sitter` `LLMs`
 
-**[Suspicious Login Detection](https://github.com/11saishiva/suspicious-login-detector)**
+</td>
+<td width="50%">
 
-A machine learning system for identifying anomalous login activity using behavioural and IP-based features, with automated alerting.
+### 🔐 Suspicious Login Detection
+**Real-time ML Risk Detection**
 
-`Python` `Scikit-learn` `Logistic Regression` `SMOTE`
+Detects anomalous login activity using IP-based and behavioural signals with adaptive risk scoring.
 
-**[TrustNote AI – Counterfeit Currency Detection](https://github.com/11saishiva/trustnote-ai)**
+`Python` `Machine Learning` `REST APIs` `JWT`
 
-An image classification system for Indian banknote authenticity verification using deep learning.
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-`Python` `PyTorch` `MobileNetV3`
+### 💵 TrustNote AI
+**Counterfeit Indian Currency Detection**
 
-**[VolterraEx – Neural BSDE Pricing](https://github.com/11saishiva/rough-volatility-simulator)**
+Deep learning-based image classification system for identifying counterfeit Indian currency notes.
 
-A deep learning framework exploring American option pricing and optimal stopping under rough stochastic volatility.
+`PyTorch` `MobileNetV3` `Computer Vision`
 
-`Python` `TensorFlow` `Monte Carlo Simulation` `Quantitative Finance`
+</td>
+<td width="50%">
 
-**[Household Expenditure Analysis](https://github.com/11saishiva/clustering-household-expenditure-eda)**
+### 📈 VolterraEx
+**Neural BSDE & Option Pricing**
 
-An empirical data science project exploring household consumption patterns using unsupervised learning and economic datasets.
+Explores American option pricing and optimal stopping problems using deep learning and Monte Carlo simulations.
 
-`Python` `Pandas` `K-Means` `GMM` `Data Analysis`
+`Python` `TensorFlow` `Deep Learning` `Quant Finance`
 
-**[CineMatch](https://github.com/11saishiva/CineMatch)**
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-An AI-powered movie recommendation platform built with a modern full-stack architecture.
+### 📊 Household Spending Analysis
+**Consumption Pattern Modelling**
 
-`React` `TypeScript` `Express.js` `Gemini API`
+Unsupervised learning framework analysing household expenditure patterns using large-scale economic datasets.
 
-### Experience
+`Python` `Pandas` `K-Means` `GMM`
 
-- **MLOps Engineering Intern** — Sify Technologies
-- **Machine Learning Intern** — Digitraly
-- **Equity Research Analyst Intern** — Harion Research
+</td>
+<td width="50%">
 
-### Research & Publications
+### 🎬 CineMatch
+**Movie Recommendation Platform**
 
-- Research paper: *Neural BSDE Pricing of American Options under Rough Stochastic Volatility* — Accepted at ICFMCF 2026, IIT Madras.
-- Patent filed: *Assistive Writing System for Dyslexia* — IN202541069649.
+A full-stack movie discovery and recommendation application.
 
-### Education
+`React` `TypeScript` `Node.js` `Express`
 
-**B.Tech – Computer Science Engineering**
-Honours in Financial Technologies  
-RM Institute of Science and Technology | 2023–2027
+</td>
+</tr>
+</table>
 
 ---
 
-<p align="center">
-  <i>Building, experimenting, and learning at the intersection of intelligence and engineering.</i>
-</p>
+## 💼 Experience
+
+| Organization | Role |
+|:---|:---|
+| 🟣 Sify Technologies | MLOps Engineering Intern |
+| 🔵 Digitraly | Machine Learning Intern |
+| 🟢 Harion Research | Equity Research Analyst Intern |
+
+---
+
+## 📚 Research & Publications
+
+🔬 **Neural BSDE Pricing of American Options under Rough Stochastic Volatility**
+
+Accepted at the 8th International Conference on Financial Markets & Corporate Finance (ICFMCF 2026), IIT Madras.
+
+💡 **Patent Filed — Assistive Writing System for Dyslexia**
+
+Indian Patent Office | IN202541069649
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=11saishiva&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=11saishiva&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=11saishiva&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌌 Beyond the Code
+
+*Curiosity drives exploration. Engineering turns ideas into reality.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00D4FF&height=100&section=footer" width="100%"/>
+
+</div>
